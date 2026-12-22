@@ -1,0 +1,31 @@
+{
+  "log_dir": "logs",
+  "poll_ms": 350,
+  "theme": "light",
+  "pet": {
+    "enabled": true,
+    "size": 84
+  },
+  "tray": {
+    "normal": "assets/pet/pet_normal.png",
+    "active": "assets/pet/pet_active.png"
+  },
+  "thresholds": {
+    "yellow_low": 105000,
+    "ap_total_low": 250,
+    "oil_low": 1000
+  },
+  "event": {
+    "mode": "auto",
+    "end": ""
+  },
+  "pt_ocr": {
+    "adb": "",
+    "serial": "",
+    "alas_python": ""
+  },
+  "updates": {
+    "enabled": true,
+    "auto_pt": true
+  }
+}
